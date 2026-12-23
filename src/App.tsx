@@ -1,6 +1,7 @@
 import { ArrowDownRight, ArrowUpRight, Code2, Megaphone, BarChart2 } from "lucide-react";
 import psicologia from "./assets/psicologia.png";
 import salong from "./assets/salong.png";
+import snussidan from "./assets/snussidan.png";
 
 const projects = [
   {
@@ -12,6 +13,17 @@ const projects = [
     codeUrl: "https://github.com/linneanore",
     imgSrc: psicologia,
     imgAlt: "Psicólogo General Sanitario webbplats",
+  },
+
+      {
+    number: "02",
+    title: "Snussidan",
+    type: "E-handel + Frontend",
+    result: "Praktikprojekt på Prima Nordic Solutions: en webbshop i drift. Jag arbetade med produktbilder, copywriting, frontendkod, API-hantering och responsivitet.",
+    liveUrl: "https://snussidan.se/",
+    imgSrc: snussidan, 
+    imgAlt: "Startsidan på webbshoppen Snussidan",
+    imgPosition: "object-left-top",
   },
 
   {
