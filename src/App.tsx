@@ -87,10 +87,10 @@ export default function App() {
                 fontSize: "clamp(4.4rem, 9vw, 9.5rem)",
               }}
             >
-              Idéer som<br />klickar.
+              Från idé till <br />publicering.
             </h1>
             <p className="mt-9 max-w-xl text-lg leading-relaxed md:text-2xl">
-              Strategi, kod och kreativitet i ett. Jag hjälper varumärken att synas, växa och göra intryck online.
+              Jag kombinerar grafisk produktion, copywriting och webbutveckling för att leverera innehåll som är genomarbetat och redo att publiceras.
             </p>
           </div>
           <a
@@ -134,35 +134,35 @@ export default function App() {
             <span style={{ fontStyle: "italic" }}>Alltid mänsklig.</span>
           </h2>
           <p className="mt-8 max-w-md leading-relaxed" style={{ color: "var(--muted-foreground)", fontSize: "1rem" }}>
-  Att kombinera kreativitet med strategi och faktiskt mäta om det funkar är det som driver mig. Jag rör mig naturligt mellan design, kod och marknadsföring och trivs som bäst när jag får jobba med hela kedjan.
+  Med strategin som grund och människan i fokus tar jag idéer hela vägen till färdig leverans. Jag är noggrann i detaljerna, driven i genomförandet och följer upp resultatet.
 </p>
         </div>
         <div className="grid divide-y" style={{ borderColor: "var(--border)" }}>
           <article className="p-6 md:p-10">
             <Megaphone strokeWidth={1.4} size={34} />
             <h3 className="mt-10" style={{ fontFamily: "'DM Serif Display', serif", fontSize: "1.875rem" }}>
-              Marknadsföring med mening
+              Grafiskt innehåll
             </h3>
             <p className="mt-4 max-w-lg leading-relaxed" style={{ color: "var(--muted-foreground)" }}>
-              Meta Ads, Google Ads och LinkedIn. Jag planerar och genomför kampanjer från strategi till resultat med fokus på konvertering och mätbar tillväxt.
+              Bilder och material för webb och sociala medier, i verktyg som Figma, Canva och InDesign. Just nu utvecklar jag mig inom banners och produktblad.
             </p>
           </article>
           <article className="p-6 md:p-10">
             <Code2 strokeWidth={1.4} size={34} />
             <h3 className="mt-10" style={{ fontFamily: "'DM Serif Display', serif", fontSize: "1.875rem" }}>
-              SEO och webb som faktiskt syns
+              Webb och e-handel
             </h3>
             <p className="mt-4 max-w-lg leading-relaxed" style={{ color: "var(--muted-foreground)" }}>
-              Från sökordsanalys till teknisk SEO och WordPress. Jag bygger en digital närvaro som rankar, konverterar och håller över tid.
+             Från produktbild och text till teknisk SEO och WordPress. Jag bygger en digital närvaro som rankar, konverterar och håller över tid.
             </p>
           </article>
           <article className="p-6 md:p-10">
             <BarChart2 strokeWidth={1.4} size={34} />
             <h3 className="mt-10" style={{ fontFamily: "'DM Serif Display', serif", fontSize: "1.875rem" }}>
-              Beslut baserade på data
+              Marknadsföring och data
             </h3>
             <p className="mt-4 max-w-lg leading-relaxed" style={{ color: "var(--muted-foreground)" }}>
-              Google Analytics, kampanjanalys och löpande optimering. Jag följer upp vad som funkar och justerar kontinuerligt för bättre resultat.
+              Kampanjer i Meta Ads, Google Ads och LinkedIn, uppföljda med Google Analytics. Nu vill jag växa inom innehåll för sociala medier och tränar genom egna konceptprojekt.
             </p>
           </article>
         </div>
@@ -172,8 +172,8 @@ export default function App() {
 <section className="grid grid-cols-2 md:grid-cols-4" style={{ background: "var(--lilac)", borderTop: "1px solid var(--border)", borderBottom: "1px solid var(--border)" }}>
   {[
     { title: "Frontend", items: ["React", "TypeScript", "Tailwind", "HTML & CSS"] },
-    { title: "Marketing", items: ["SEO", "Google Analytics", "Meta Ads", "WordPress"] },
-    { title: "Verktyg", items: ["Figma", "Photoshop", "Canva", "Lighthouse"] },
+    { title: "Marketing", items: ["SEO", "Google Analytics", "Meta Ads", "Google Ads", "Wordpress"] },
+    { title: "Design & innehåll", items: ["Figma", "Photoshop", "Canva", "Lighthouse", "InDesign", "Copywriting"] },
     { title: "Backend", items: ["Supabase", "Node.js", "API-integrationer", "Git"] },
   ].map((col) => (
     <div key={col.title} className="px-8 py-14" style={{ borderRight: "1px solid var(--border)" }}>
