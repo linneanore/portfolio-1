@@ -2,6 +2,7 @@ import { ArrowDownRight, ArrowUpRight, Code2, Megaphone, BarChart2 } from "lucid
 import psicologia from "./assets/psicologia.png";
 import salong from "./assets/salong.png";
 import snussidan from "./assets/snussidan.png";
+import primanordic from"./assets/primanordic.png";
 
 const projects = [
   {
@@ -26,15 +27,16 @@ const projects = [
     imgPosition: "object-left-top",
   },
 
-  {
-    number: "03",
-    title: "WCAG Audit",
-    type: "Tillgänglighet + Analys",
-    result: "Analys och utvärdering av webbplatser mot WCAG 2.1 AA med verktyg som Lighthouse och Axe. Dokumenterade brister med konkreta åtgärdsförslag.",
-    codeUrl: "https://github.com/linneanore",
-    imgSrc: "https://images.unsplash.com/photo-1498049860654-af1a5c566876?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
-    imgAlt: "WCAG Accessibility Audit",
-  },
+{
+  number: "03",
+  title: "Prima Nordic",
+  type: "Webbdesign + Frontend",
+  result: "Under praktiken på Prima Nordic tog jag fram den grafiska designen för webbyråns hemsida i Figma, där layout och visuellt uttryck fick ta form innan någon kod skrevs. Därefter påbörjade jag uppbyggnaden av sidan.",
+  liveUrl: "https://primasolution.se/sv",
+  imgSrc: primanordic,
+  imgAlt: "Startsidan på webbyrån Prima Nordics hemsida",
+},
+
   {
     number: "04",
     title: "Salon Booking Admin",
